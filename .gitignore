@@ -1,0 +1,16 @@
+*.class
+*.jar
+*.log
+.DS_Store
+build/
+dist/
+target/
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
